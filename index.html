@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanvariya Home Decor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="logo">Sanvariya Home Decor</div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="account.html">Account / Login</a>
+            <a href="admin.html" id="admin-link" style="display:none;">Admin Panel</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sanvariya Home Decor</h1>
+            <p>Premium Fabrics, Luxury Draperies & Handpicked Collections</p>
+            <a href="#products" class="btn">Explore Products</a>
+        </div>
+    </section>
+
+    <!-- Products Collection -->
+    <main id="products">
+        <h2 class="section-title">Our Exclusive Collection</h2>
+        <div class="product-grid" id="product-container">
+            <!-- Products will load dynamically from Firebase here -->
+            <p style="text-align: center; grid-column: 1/-1; color: #666;">Loading authentic products...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sanvariya Home Decor | Premium Quality Assured</p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

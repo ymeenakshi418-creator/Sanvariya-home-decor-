@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Sanvariya Home Decor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Sanvariya Admin</div>
+        <nav><a href="index.html">Back to Shop</a></nav>
+    </header>
+
+    <div class="admin-container" id="admin-restricted-content" style="display:none; padding: 40px 5%;">
+        <div class="admin-grid">
+            <!-- Product Upload Form -->
+            <section class="admin-card">
+                <h2>Upload New Product</h2>
+                <form id="product-form">
+                    <div class="form-group">
+                        <label>Product Name</label>
+                        <input type="text" id="p-name" placeholder="e.g., Premium Jasmine Vine Sage Green Fabric" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Image Link (URL)</label>
+                        <input type="text" id="p-img" placeholder="https://example.com/image.jpg" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Price (₹)</label>
+                        <input type="number" id="p-price" placeholder="499" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Product Link (Meesho/Amazon/Flipkart)</label>
+                        <input type="text" id="p-link" placeholder="Paste the actual product link here" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Select Platform</label>
+                        <select id="p-platform">
+                            <option value="meesho">Meesho</option>
+                            <option value="amazon">Amazon</option>
+                            <option value="flipkart">Flipkart</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="admin-btn">Add Product to Website</button>
+                </form>
+            </section>
+
+            <!-- Super Admin Controls -->
+            <section class="admin-card" id="super-admin-only" style="display:none;">
+                <h2>Manage Sub-Admins</h2>
+                <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Only the owner (yadavsunny9680@gmail.com) can see this section to grant access to others.</p>
+                <div class="form-group">
+                    <label>New Admin Email Address</label>
+                    <input type="email" id="new-admin-email" placeholder="helper-email@gmail.com">
+                </div>
+                <button onclick="grantAccess()" class="admin-btn secondary">Grant Admin Access</button>
+            </section>
+        </div>
+    </div>
+
+    <div id="admin-denied-message" style="text-align: center; margin-top: 100px; padding: 20px;">
+        <h2 style="color: #ff1e56;">Access Denied</h2>
+        <p>Aap is page ko access nahi kar sakte. Kripya <a href="account.html">Account Page</a> par jaakar sahi email se login karein.</p>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

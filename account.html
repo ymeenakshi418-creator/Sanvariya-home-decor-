@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - Sanvariya Home Decor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Sanvariya Home Decor</div>
+        <nav><a href="index.html">Home</a></nav>
+    </header>
+
+    <div class="auth-container">
+        <!-- Before Login -->
+        <div id="login-box" class="auth-card">
+            <h2>Customer & Admin Login</h2>
+            <p>Apne authenticated Google account se surakshit login karein.</p>
+            <button onclick="googleLogin()" class="google-btn">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" width="20">
+                Continue with Google
+            </button>
+        </div>
+
+        <!-- After Login -->
+        <div id="user-profile" class="auth-card" style="display:none;">
+            <h2>Profile Details</h2>
+            <div class="profile-info">
+                <p><strong>Name:</strong> <span id="user-name"></span></p>
+                <p><strong>Email:</strong> <span id="user-email"></span></p>
+            </div>
+            <button id="go-admin" class="admin-panel-btn" style="display:none;" onclick="location.href='admin.html'">Go to Admin Dashboard</button>
+            <button onclick="logout()" class="logout-btn">Logout from Account</button>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
